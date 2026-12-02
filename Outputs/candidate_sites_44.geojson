@@ -1,0 +1,4 @@
+{
+  "type" : "FeatureCollection",
+  "features" : [{"type":"Feature","id":4,"geometry":{"type":"Point","coordinates":[28.294007361462786,-15.345124917478655]},"properties":{"OBJECTID":4,"Id":18,"gridcode":7,"ORIG_FID":4}}]
+}
