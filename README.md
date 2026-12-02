@@ -85,3 +85,12 @@ Lusaka 5G Suitability Analysis/
 - **Road Network:** OpenStreetMap (OSM) road layers.
 - **Elevation / Slope:** Digital Elevation Model (DEM) derived slope surface.
 - **Study Boundary:** Lusaka Corridor Area of Interest (`Lusaka_AOI`, `237.00 km²`).
+
+---
+
+## Author & Contact
+
+**Mumba Mumba**  
+Email: `mumbaap789@gmail.com`
+
+Email me if you have a GIS problem to be solved because anything is spatial.
