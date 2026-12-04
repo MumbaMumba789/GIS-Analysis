@@ -1,0 +1,25 @@
+﻿# Virtual environment & Python cache
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Large spatial datasets, model weights & binary array archives
+data/
+models/*.pt
+outputs/*.npz
+outputs/gis/*.tif
+outputs/gis/*.gpkg
+*.tif
+*.tiff
+*.gpkg
+*.shp
+*.dbf
+*.shx
+*.prj
+
+# OS & editor files
+.DS_Store
+Thumbs.db
+.vscode/
