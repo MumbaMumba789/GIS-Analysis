@@ -1,25 +1,64 @@
-﻿# GIS Analysis & Spatial Optimization Portfolio
+﻿# 🌍 GIS Analysis & Spatial Optimization Portfolio
 
-A geospatial data science, spatial modeling, and infrastructure site-selection portfolio focused on **Greater Lusaka, Zambia** (`EPSG:32735` / WGS 1984 UTM Zone 35S). This repository brings together spatial suitability analysis, mathematical site optimization, GIS layer exports, and interactive visualization workflows.
+**Turning spatial data into decisions for Greater Lusaka, Zambia.**
 
-## Portfolio Projects
+This portfolio brings together geospatial data science, spatial modeling, and infrastructure site selection. Each project takes a real planning question, answers it with data, and delivers outputs you can open in a GIS or explore in a dashboard.
 
-### 1. Greater Lusaka Water Kiosk & Borehole Site Optimizer (`lusaka-water-optimizer/`)
-An end-to-end spatial modeling and optimization pipeline for siting **water kiosks** and **boreholes** across Greater Lusaka:
-- **Spatial Grid:** `842 x 1016` cells (`~30.46 m` resolution), `420,517` valid AOI cells in `EPSG:32735`.
-- **Feature Pipeline (`src/prepare_features.py`):** Aligns DEM elevation, slope, population, road distance, hydrography distance, and 500 m building density rasters into a unified feature stack.
-- **Suitability Model (`src/train_suitability.py`):** Trains a PyTorch neural network (`SuitabilityNet`) to generate kiosk and borehole suitability surfaces.
-- **Spatial Optimizer (`src/optimize_sites.py`):** Uses `scipy.spatial.cKDTree` and `scipy.optimize.milp` (with spatial fallback) to select candidate kiosks and boreholes under minimum self-spacing and cross-spacing rules.
-- **GIS Export & App (`src/export_gis.py`, `app/streamlit_app.py`):** Exports GeoTIFFs and a GeoPackage for ArcGIS Pro / QGIS and provides an interactive Streamlit dashboard for filtering and inspecting sites.
+> 📐 All work is in `EPSG:32735` (WGS 84 / UTM Zone 35S).
 
-### 2. Lusaka Corridor Airtel 5G Site Suitability & Coverage Gap POC (`lusaka network(5G) optimizer/`)
-A multi-criteria GIS site suitability and coverage gap proof-of-concept evaluating **Airtel** network suitability and site placement across the Lusaka corridor in `EPSG:32735` using ArcGIS Pro / QGIS spatial layers and analytical outputs.
+---
 
-## Core Tools & Stack
-- **Languages & Libraries:** Python, NumPy, Pandas, SciPy, PyTorch, GeoPandas, Rasterio, Matplotlib, Streamlit
-- **GIS & Analytics:** ArcGIS Pro, QGIS, PostgreSQL / PostGIS, Microsoft Excel, Power BI
+## 📂 Projects at a Glance
 
-## Contact & Links
-- **Email:** mumbaap789@gmail.com
-- **LinkedIn:** https://www.linkedin.com/in/mumba-mumba-393a2737a/
-- **GitHub:** https://github.com/MumbaMumba789/GIS-Analysis
+| # | Project | What it answers | Folder |
+|---|---------|-----------------|--------|
+| 1 | 💧 **Water Kiosk & Borehole Site Optimizer** | Where should new water points go? | [`lusaka-water-optimizer/`](lusaka-water-optimizer/) |
+| 2 | 📡 **Airtel 5G Site Suitability & Coverage Gap POC** | Where are the network gaps, and where should new sites go? | [`lusaka network(5G) optimizer/`](<lusaka network(5G) optimizer/>) |
+
+---
+
+## 💧 1. Greater Lusaka Water Kiosk & Borehole Site Optimizer
+
+An end-to-end pipeline that scores land for water-point suitability, then picks the best sites while respecting spacing rules.
+
+![Greater Lusaka Water Kiosk Suitability & Selected Sites](lusaka-water-optimizer/assets/lusaka_water_suitability_map.png)
+
+**Highlights**
+- 🗺️ Suitability maps for **water kiosks** and **boreholes** across Greater Lusaka
+- 📍 **75 optimized sites** selected: 40 kiosks and 35 boreholes
+- 📦 Exports ready for **ArcGIS Pro** and **QGIS** (GeoTIFFs and GeoPackage)
+- 🖥️ Interactive **Streamlit** app with filters, CSV export, and PNG download
+
+👉 **[Open the project](lusaka-water-optimizer/)** for the full write-up and results.
+
+---
+
+## 📡 2. Lusaka Corridor Airtel 5G Site Suitability & Coverage Gap POC
+
+A multi-criteria GIS proof-of-concept that evaluates network suitability and coverage gaps along the Lusaka corridor, built with ArcGIS Pro and QGIS layers and analytical outputs.
+
+**Highlights**
+- 🎯 Multi-criteria suitability analysis for candidate site placement
+- 📶 Coverage gap identification across the corridor
+- 🗂️ Spatial layers and outputs ready for review in GIS software
+
+👉 **[Open the project](<lusaka network(5G) optimizer/>)**
+
+---
+
+## 🛠️ Tools & Stack
+
+| Area | Tools |
+|------|-------|
+| **Languages & Libraries** | Python, NumPy, Pandas, SciPy, PyTorch, GeoPandas, Rasterio, Matplotlib, Streamlit |
+| **GIS & Analytics** | ArcGIS Pro, QGIS, PostgreSQL / PostGIS, Microsoft Excel, Power BI |
+
+---
+
+## 📬 Let's Connect
+
+- 📧 **Email:** [mumbaap789@gmail.com](mailto:mumbaap789@gmail.com)
+- 💼 **LinkedIn:** [Mumba Mumba](https://www.linkedin.com/in/mumba-mumba-393a2737a/)
+- 🐙 **GitHub:** [MumbaMumba789](https://github.com/MumbaMumba789)
+
+*Open to GIS, spatial analytics, and data science opportunities.*
